@@ -1,3 +1,6 @@
+import os
+if os.path.exists('excuse.txt'):
+    print(open('excuse.txt').read().strip())
 from PIL import Image, ImageDraw
 W=H=1024
 img=Image.new('RGB',(W,H),(245,238,225)); d=ImageDraw.Draw(img)
