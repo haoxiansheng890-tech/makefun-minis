@@ -1,5 +1,0 @@
-{
-  "runtime": "python",
-  "entry": "main.py",
-  "command": "python3 main.py"
-}
